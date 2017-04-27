@@ -13,8 +13,13 @@
 * 노트 앱에서 가장 중요한 노트쓰기를 하는 Write페이지입니다. 기본적으로 작성하려고 한 시간이 표시되어 있으며 아래 SAVE버튼을 통해서 노트의 내용을 저장할 수 있습니다. 옆에는 구글맵을 추가해서 지도를 볼 수 있는 소소한 묘미를 즐길수 있으며 노트창의 상단 오른쪽에서 페이지를 공유하는 공유버튼을 통해서 여러 사이트에 이 사이트를 공유할 수 있습니다. 분명 webcomponent에서 글쓰는 라이브러리를 import해서 썻는데 분명 글씨 크기 조절 및 밑줄 추가 등등의 기능들이 구현되어야 하나 쓰기만 구현되어서 이해가 되지 않습니다..
 
 ![](http://postfiles2.naver.net/MjAxNzA0MjdfMTE0/MDAxNDkzMjY4MzgyNDYy.n89kxXQ8wWJyQ7jtHnGjfb4RmJQWIc7b4FMqpJQc2q4g.h8VxqpQSALy_79bH9WWnYXEWgFzdInyArYPvGU2Ktmgg.PNG.dhrudtn7187/noname04.png?type=w3)
-* 
+* 포켓몬 도감을 추가했는데 사진 외에도 다른 종류의 포켓몬 도감을 추가해서 2가지 바가 생성되어 있습니다. 언더바를 생성해서 찾을 수 있으며 아니면 이름 검색을 통해서 원하는 포켓몬을 찾을 수 있습니다.
+
 ![](http://postfiles10.naver.net/MjAxNzA0MjdfMjYg/MDAxNDkzMjY4MzgyNzA0.isUSt6K8iTmvPY-1bEPmKLUmpUURRAMaRaejCIcwnygg.Uuv3jvsS9NlbPP19klOp5b7gf75g4f-CLBoEAUjuYVAg.PNG.dhrudtn7187/noname05.png?type=w3)
+* 실시간으로 현재시간을 시,분,초로 나타내주는 시계와 걸린시간을 측정하거나 타임어택을 할 때 사용하는 스톱워치도 2종류를 구현했습니다. start버튼을 누르면 시작하고 reset버튼을 누르면 초기화가 됩니다.
+
 ![](http://postfiles13.naver.net/MjAxNzA0MjdfMjQg/MDAxNDkzMjY4MzgzMTA3.KZTIJw6ggH_HTawR5-8xspHcoi0OdZKylb_ipNHAcHkg.k5RauTpVSfkE5037-KOR64zZ21hcznNNZEVh0qUBZa4g.PNG.dhrudtn7187/noname06.png?type=w3)
+* 마지막으로 캘린더 입니다. 연도를 더블클릭하면 다른 연도를 볼 수 있으며 마찬가지로 월이나 일도 움직여서 볼 수 있습니다.
+
 
 **참고한 링크** : https://github.com/ohgyeongsu/SE-2017.git, https://www.webcomponents.org/
