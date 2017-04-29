@@ -6,13 +6,17 @@
 
 * 기획서에서 구현하고자 했어던 기능들 중 노트 삭제와 불러와서 수정하는 기능을 위해서 DELETE,MODIFY 버튼을 추가했으나 아쉽게도 구현하지 못했기 때문에 언제가 구현해보고 싶다.
 
-1. **Memory**
+2. **Other**
 
 ![](http://postfiles8.naver.net/MjAxNzA0MjlfNjkg/MDAxNDkzNDc0MTMxNjAy.Q1vuviMOdpR_URKc-coNqsGf9M9u6c96CKvh34vQEUMg.OZwgqQ0bFSKeCIx7anylmiZA8nA7GHwm1_XhKsuvJzkg.PNG.dhrudtn7187/noname02.png?type=w3)
 * 두 종류의 노래를 재생가능하면서 다른 페이지에서도 작동되어 노래를 들으면서 다른 작업을 할 수 있습니다. 아래 그림은 여러 그림을 슬라이드로 표시하고 있습니다. 그림에 마우스를 올려놓으면 다음 화면으로 넘길 수 있는 화살표가 생성되어 두 번 클릭시 다음 화면으로 넘어갑니다.
 
+3. **Write**
+
 ![](http://postfiles14.naver.net/MjAxNzA0MjlfMjQ2/MDAxNDkzNDc0MTMxNzkz.95qfwzvniOQJ_9hlphsINv3jJ3oeh1zFSU5y94DJiWMg.T2wcirHGHwfF9pK4mG5VwdjoZLvf7Dc79kUvaXQWgXcg.PNG.dhrudtn7187/noname03.png?type=w3)
 * 노트 앱에서 가장 중요한 노트쓰기를 하는 Write페이지입니다. 기본적으로 작성하려고 Write페이지를 호출한 시간이 표시되어 있으며 아래 SAVE버튼을 통해서 노트의 내용을 저장할 수 있습니다. 옆에는 구글맵을 추가해서 지도를 볼 수 있는 소소한 묘미를 즐길수 있으며 노트창의 상단 오른쪽에서 페이지를 공유하는 공유버튼을 통해서 여러 사이트에 이 사이트를 공유할 수 있습니다. 분명 webcomponent에서 글쓰는 라이브러리를 import해서 썻는데 분명 글씨 크기 조절 및 밑줄 추가 등등의 기능들이 구현되어야 하나 쓰기만 구현되어서 이것도 수정하고 싶은 것 중 하나입니다. 추가로 SAVE버튼 옆에 조그만한 파레트버튼이 있는데 이 버튼은 RGB형태로 되어있는 색깔들을 확인할 수 있습니다.
+
+4. **etc**
 
 ![](http://postfiles7.naver.net/MjAxNzA0MjlfMjUy/MDAxNDkzNDc0MTMxOTUy.uBrKPeZYE3zYHjVmm4llvJBmYlHon5zdLIecb1bjsBsg.L4URP691LvNvJDANXFU4UseCelfm5KH1jEhGrO4z9hwg.PNG.dhrudtn7187/noname04.png?type=w3)
 * 포켓몬 도감을 추가했는데 사진 외에도 다른 종류의 포켓몬 도감을 추가해서 2가지 바가 생성되어 있습니다. 언더바를 생성해서 찾을 수 있으며 아니면 이름 검색을 통해서 원하는 포켓몬을 찾을 수 있습니다.
