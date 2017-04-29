@@ -1,5 +1,5 @@
 # Project#1 2014038059 오경수
-
+1. **Memory**
 ![](http://postfiles16.naver.net/MjAxNzA0MjlfMTc0/MDAxNDkzNDc0MTMxMjQ4.zN3My1QZNjj9KHQR2DJ-sDj1jObV5euIkjdnNrS0vyYg.WfEaJUGaO-ZOLB2MIwaZV6B3VAl-DDUD-DlgWsK5Tpkg.PNG.dhrudtn7187/noname01.png?type=w3)
 * Memory페이지인데 노트의 저장된 내용을 불러오는 페이지 입니다. 저장된 순서대로 위에서 왼쪽부터 오른쪽으로 나열되어 있으며 각각의 노트에 화면이 무한정 커지지않기 위해서 노트 크기를 지정하고 스크롤바로 볼 수 있게 했습니다. 다른기능으로는 NEW버튼은 클릭시 Write페이지로 이동하도록 구현이 되어있습니다.
 
