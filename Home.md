@@ -1,7 +1,9 @@
 # Project#1 2014038059 오경수
 
 ![](http://postfiles16.naver.net/MjAxNzA0MjlfMTc0/MDAxNDkzNDc0MTMxMjQ4.zN3My1QZNjj9KHQR2DJ-sDj1jObV5euIkjdnNrS0vyYg.WfEaJUGaO-ZOLB2MIwaZV6B3VAl-DDUD-DlgWsK5Tpkg.PNG.dhrudtn7187/noname01.png?type=w3)
-* Memory페이지인데 노트의 저장된 내용을 불러오는 페이지 입니다. 저장된 순서대로 위에서 왼쪽부터 오른쪽으로 나열되어 있으며 각각의 노트에 화면이 무한정 커지지않기 위해서 노트 크기를 지정하고 스크롤바로 볼 수 있게 했습니다. 다른 기능으로 DELETE,MODIFY 버튼이 있는데 버튼 이름 그래도 노트 삭제와 수정을 위한 버튼이나 죽어라 노력했어도 구현하지 못했기 때문에 언제가 구현해보고 싶다. 마지막으로 NEW버튼은 클릭시 Write페이지로 이동하도록 구현이 되어있습니다.
+* Memory페이지인데 노트의 저장된 내용을 불러오는 페이지 입니다. 저장된 순서대로 위에서 왼쪽부터 오른쪽으로 나열되어 있으며 각각의 노트에 화면이 무한정 커지지않기 위해서 노트 크기를 지정하고 스크롤바로 볼 수 있게 했습니다. 다른기능으로는 NEW버튼은 클릭시 Write페이지로 이동하도록 구현이 되어있습니다.
+
+* 기획서에서 구현하고자 했어던 기능들 중 노트 삭제와 불러와서 수정하는 기능을 위해서 DELETE,MODIFY 버튼을 추가했으나 아쉽게도 구현하지 못했기 때문에 언제가 구현해보고 싶다.
 
 ![](http://postfiles8.naver.net/MjAxNzA0MjlfNjkg/MDAxNDkzNDc0MTMxNjAy.Q1vuviMOdpR_URKc-coNqsGf9M9u6c96CKvh34vQEUMg.OZwgqQ0bFSKeCIx7anylmiZA8nA7GHwm1_XhKsuvJzkg.PNG.dhrudtn7187/noname02.png?type=w3)
 * 두 종류의 노래를 재생가능하면서 다른 페이지에서도 작동되어 노래를 들으면서 다른 작업을 할 수 있습니다. 아래 그림은 여러 그림을 슬라이드로 표시하고 있습니다. 그림에 마우스를 올려놓으면 다음 화면으로 넘길 수 있는 화살표가 생성되어 두 번 클릭시 다음 화면으로 넘어갑니다.
