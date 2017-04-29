@@ -4,7 +4,9 @@
 ![](http://postfiles16.naver.net/MjAxNzA0MjlfMTc0/MDAxNDkzNDc0MTMxMjQ4.zN3My1QZNjj9KHQR2DJ-sDj1jObV5euIkjdnNrS0vyYg.WfEaJUGaO-ZOLB2MIwaZV6B3VAl-DDUD-DlgWsK5Tpkg.PNG.dhrudtn7187/noname01.png?type=w3)
 * Memory페이지인데 노트의 저장된 내용을 불러오는 페이지 입니다. 저장된 순서대로 위에서 왼쪽부터 오른쪽으로 나열되어 있으며 각각의 노트에 화면이 무한정 커지지않기 위해서 노트 크기를 지정하고 스크롤바로 볼 수 있게 했습니다. 다른기능으로는 NEW버튼은 클릭시 Write페이지로 이동하도록 구현이 되어있습니다.
 
-* 기획서에서 구현하고자 했어던 기능들 중 노트 삭제와 불러와서 수정하는 기능을 위해서 DELETE,MODIFY 버튼을 추가했으나 아쉽게도 구현하지 못했기 때문에 언제가 구현해보고 싶다.
+* 기획서에서 구현하고자 했어던 여러 기능들 중 당장 구현할수 있을 것 같은 노트 삭제와 불러와서 수정하는 기능을 위해서 DELETE,MODIFY 버튼을 추가했으나 아쉽게도 구현하지 못했기 때문에 언제가 구현해보고 싶다.
+
+* 백엔드를 Node.js의 Express를 실행하면서 sqlite3를 이용해 만들어놓은 DB파일에 테이블에 저장되어있는 노트의 내용을 api/list라는 주소에 담아서 가져오면 Polymer 라이브러리에서 가져온 기능을 통해서 실제로 보여주는것으로 구현되어 있습니다.
 
 2. **Other**
 
