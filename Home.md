@@ -6,6 +6,8 @@
 
 * 기획서에서 구현하고자 했어던 기능들 중 노트 삭제와 불러와서 수정하는 기능을 위해서 DELETE,MODIFY 버튼을 추가했으나 아쉽게도 구현하지 못했기 때문에 언제가 구현해보고 싶다.
 
+1. **Memory**
+
 ![](http://postfiles8.naver.net/MjAxNzA0MjlfNjkg/MDAxNDkzNDc0MTMxNjAy.Q1vuviMOdpR_URKc-coNqsGf9M9u6c96CKvh34vQEUMg.OZwgqQ0bFSKeCIx7anylmiZA8nA7GHwm1_XhKsuvJzkg.PNG.dhrudtn7187/noname02.png?type=w3)
 * 두 종류의 노래를 재생가능하면서 다른 페이지에서도 작동되어 노래를 들으면서 다른 작업을 할 수 있습니다. 아래 그림은 여러 그림을 슬라이드로 표시하고 있습니다. 그림에 마우스를 올려놓으면 다음 화면으로 넘길 수 있는 화살표가 생성되어 두 번 클릭시 다음 화면으로 넘어갑니다.
 
